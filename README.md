@@ -58,9 +58,9 @@ My research explores how governed data, institutional knowledge and responsible 
 
 | Framework | Purpose |
 | --- | --- |
-| [JDGF — Judicial Data Governance Framework](https://github.com/lioneldyla/jdgf-framework) | Judicial data governance methodology covering data quality, accountability and institutional maturity |
-| MDA — Diligence–Action Method | Integrated approach to institutional action management, monitoring and evaluation, linking planned activities, completed actions, evidence and outstanding work |
-| MIISII — Integrated Method for Institutional Information Systems Engineering | Methodological framework covering organisational diagnosis, system design, evaluation and sustainable transformation |
+| [JDGF: Judicial Data Governance Framework](https://github.com/lioneldyla/jdgf-framework) | Judicial data governance methodology covering data quality, accountability and institutional maturity |
+| MDA: Diligence-Action Method | Integrated approach to institutional action management, monitoring and evaluation, linking planned activities, completed actions, evidence and outstanding work |
+| MIISII: Integrated Method for Institutional Information Systems Engineering | Methodological framework covering organisational diagnosis, system design, evaluation and sustainable transformation |
 | Institutional, Systems and Decision Intelligence | Research approach connecting organisations, information, knowledge and decision-making |
 
 **Research status:** JDGF, MDA and MIISII are proposed methodological frameworks under development or experimentation. MDA and MIISII are documented in unpublished working papers. Research manuscripts, engineering prototypes and peer-reviewed publications are distinguished; no academic validation is claimed without supporting evidence.
@@ -123,9 +123,9 @@ These initiatives represent an evolving architecture and research direction. Not
 The following yearbooks are official institutional publications of the Ministry of Justice of Côte d’Ivoire. They are presented as institutional references, not individual publications.
 
 - [Official Judicial Statistics Repository](https://www.justice.ci/judiciaires/)
-- [Judicial and Penitentiary Statistics Yearbook 2021–2022](https://www.justice.ci/wp-content/uploads/2023/01/Annuaire-2021-2022.pdf)
-- [Judicial and Penitentiary Statistics Yearbook 2019–2020](https://www.justice.ci/wp-content/uploads/2021/12/ANNUAIRE_20_-juillet-2020.pdf)
-- [Judicial and Penitentiary Statistics Yearbook 2017–2018](https://www.justice.ci/wp-content/uploads/2021/12/ANNUAIRE-STAT-JUDICIAIRES-ET-PENITENTIARES-2017-2018.pdf)
+- [Judicial and Penitentiary Statistics Yearbook 2021-2022](https://www.justice.ci/wp-content/uploads/2023/01/Annuaire-2021-2022.pdf)
+- [Judicial and Penitentiary Statistics Yearbook 2019-2020](https://www.justice.ci/wp-content/uploads/2021/12/ANNUAIRE_20_-juillet-2020.pdf)
+- [Judicial and Penitentiary Statistics Yearbook 2017-2018](https://www.justice.ci/wp-content/uploads/2021/12/ANNUAIRE-STAT-JUDICIAIRES-ET-PENITENTIARES-2017-2018.pdf)
 
 ## 09 · Professional and Research Collaboration
 
