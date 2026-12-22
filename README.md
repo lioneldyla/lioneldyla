@@ -1,141 +1,146 @@
 # Yoboukoua Lionel Arnaud DJORO | Lionel DYLA
 
-### Architecte de l’intelligence institutionnelle, systémique et décisionnelle publique
-**Institutional Intelligence · Public Management · Data Governance · Digital Justice · Responsible AI**
+### Institutional Intelligence and Public-Sector Decision Systems Architect
+
+**Public Management · Institutional Governance · Data Science · Digital Justice · Responsible AI**
 
 Abidjan, Côte d’Ivoire  
-[LinkedIn](https://www.linkedin.com/in/dylaprod/) · [ORCID](https://orcid.org/0009-0007-3762-9792) · [Research portfolio](https://github.com/lioneldyla/judicial-data-ai-governance-portfolio) · [Contact](mailto:dystonny@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/dylaprod/) · [ORCID](https://orcid.org/0009-0007-3762-9792) · [Research Portfolio](https://github.com/lioneldyla/judicial-data-ai-governance-portfolio) · [Contact](mailto:dystonny@gmail.com)
 
 ---
 
-## 01 · Positionnement | Professional focus
+## 01 · Professional Profile
 
-Je travaille à l’intersection du management public, de la gouvernance institutionnelle, de l’ingénierie des données et de l’intelligence artificielle. Depuis 2013, mon parcours dans l’administration judiciaire ivoirienne m’a conduit à exercer en juridiction, en administration centrale et à la Cour de cassation, sur des problématiques de modernisation, de statistiques judiciaires, de pilotage et de transformation numérique.
+I work at the intersection of public management, institutional governance, data engineering and artificial intelligence. Since 2013, my career in Côte d’Ivoire’s judicial administration has encompassed courts, the Ministry of Justice and the Court of Cassation, with responsibilities in institutional modernisation, judicial statistics, project management and digital transformation.
 
-Mon objectif est de concevoir des dispositifs qui relient les missions institutionnelles, les processus métiers, les données, les connaissances et l’aide à la décision. L’architecture de l’intelligence institutionnelle constitue mon positionnement professionnel et scientifique, et non l’intitulé d’un poste administratif.
+My work focuses on designing institutional systems that connect organisational mandates, operational processes, data governance, knowledge management and decision support. I combine public-sector experience with applied research and software engineering to improve institutional performance, strengthen accountability and support evidence-based reforms.
 
-I work at the intersection of public management, institutional governance, data engineering and responsible AI. My approach combines experience in the justice sector with applied research and software engineering to design information systems, improve institutional performance and support evidence-based decisions.
+Institutional intelligence architecture defines my professional and research approach; it is not a separate official administrative position.
 
 > Governed data, documented decisions and human accountability are foundations for sustainable institutional transformation.
 
-## 02 · Parcours | Background
+## 02 · Professional and Academic Background
 
-- **Administration judiciaire et transformation publique** — expérience professionnelle depuis 2013 : juridictions, ministère de la Justice et Cour de cassation de Côte d’Ivoire.
-- **Pilotage et ingénierie institutionnelle** — gestion de projets et programmes, études et statistiques, systèmes d’information, suivi-évaluation, accompagnement des utilisateurs et modernisation administrative.
-- **Expériences antérieures** — responsabilités en informatique et statistiques à la Cour de cassation, études et statistiques au ministère de la Justice, coordination dans le cadre du programme USAID ProJustice-CI.
-- **Formation** — Master en management de projets et programmes ; Data Science & AI, Le Wagon (batch 2149, 2025) ; formation d’administrateur des greffes et parquets à l’Institut national de formation judiciaire (INFJ), en cours depuis 2026.
-- **Recherche appliquée** — préparation d'un projet doctoral sur la gouvernance des données et la transformation numérique des systèmes judiciaires en Afrique.
+- **Judicial administration and public-sector transformation:** professional experience since 2013 across courts, the Ministry of Justice and the Court of Cassation of Côte d’Ivoire.
+- **Institutional engineering and management:** project and programme management, studies and statistics, information systems, monitoring and evaluation, user support and administrative modernisation.
+- **Previous responsibilities:** information technology and statistics at the Court of Cassation, studies and statistics at the Ministry of Justice, and coordination under the USAID ProJustice-CI Programme.
+- **Academic and professional training:** Master's degree in Project and Programme Management; Data Science & AI, Le Wagon (Batch 2149, 2025); training for court registry and prosecution service administrators at the National Institute for Judicial Training (INFJ), ongoing since 2026.
+- **Applied research:** doctoral research project in preparation on data governance and the digital transformation of judicial systems in Africa.
 
-## 03 · Domaines d’intervention | Areas of expertise
+## 03 · Areas of Expertise
 
-| Domaine / Area | Applications |
+| Domain | Scope of intervention |
 | --- | --- |
-| Management public et gouvernance institutionnelle | Diagnostic organisationnel, stratégie, pilotage de la performance, réforme et conduite du changement |
-| Gestion de projets et programmes | Planification, suivi-évaluation, gestion des risques, documentation, coordination et capitalisation |
-| Data science et gouvernance des données | ETL, qualité, métadonnées, traçabilité, indicateurs, statistiques et Business Intelligence |
-| Justice numérique et systèmes d’information | Conception de processus métiers, registres numériques, outils de pilotage et gestion des connaissances |
-| Intelligence artificielle responsable | IA locale, recherche documentaire, RAG, supervision humaine, auditabilité et évaluation |
-| Recherche, formation et transfert de compétences | Recherche appliquée, conception pédagogique, méthodes, outils et accompagnement institutionnel |
+| Public Management and Institutional Governance | Organisational assessment, strategic planning, institutional performance, reform and change management |
+| Project and Programme Management | Planning, monitoring and evaluation, risk management, documentation, coordination and lessons learned |
+| Data Science and Data Governance | ETL, data quality, metadata, traceability, performance indicators, statistics and business intelligence |
+| Digital Justice and Information Systems | Business process design, digital registries, management information systems and knowledge management |
+| Responsible Artificial Intelligence | Local AI, document intelligence, retrieval-augmented generation, human oversight, auditability and evaluation |
+| Research, Training and Capacity Building | Applied research, instructional design, methodologies, practical tools and institutional support |
 
-## 04 · Recherche | Research agenda
+## 04 · Research Agenda
 
 **Data Governance for Intelligent Justice Systems in Africa**
 
-Question directrice : comment la gouvernance des données peut-elle soutenir la transformation numérique, l’intelligence institutionnelle et l’adoption responsable de l’IA dans les systèmes judiciaires africains ?
+**Research question:** How can data governance support digital transformation, institutional intelligence and the responsible adoption of artificial intelligence across African judicial systems?
 
-How can governed data, institutional knowledge and responsible AI support accountable, human-centred digital justice in African public institutions?
+My research explores how governed data, institutional knowledge and responsible AI can strengthen accountable, human-centred digital justice in African public institutions.
 
-Axes de recherche :
+### Research priorities
 
-- Gouvernance, qualité et patrimoine des données judiciaires.
-- Justice numérique, systèmes d’information et performance institutionnelle.
-- IA responsable, maturité organisationnelle et supervision humaine.
-- Intelligence institutionnelle, recherche d’information et gestion des connaissances.
-- Évaluation scientifique, reproductibilité et transformation publique fondée sur les preuves.
+- Judicial data governance, data quality and institutional data assets.
+- Digital justice, information systems and institutional performance.
+- Responsible AI, organisational maturity and human oversight.
+- Institutional intelligence, information retrieval and knowledge management.
+- Scientific evaluation, reproducibility and evidence-based public-sector transformation.
 
-Méthodes et cadres en développement :
+### Methodological frameworks under development
 
-| Cadre | Objet |
+| Framework | Purpose |
 | --- | --- |
-| [JDGF — Judicial Data Governance Framework](https://github.com/lioneldyla/jdgf-framework) | Méthodologie de gouvernance des données judiciaires, de qualité, de responsabilité et de maturité |
-| MDA — Méthode Diligence-Action | Articulation des diligences prévues, actions réalisées, preuves et travaux résiduels |
-| MIISII — Méthode intégrée d’ingénierie des systèmes d’information institutionnels | Référentiel méthodologique, du diagnostic organisationnel à la conception, à l’évaluation et à la transformation durable |
-| Intelligence institutionnelle, systémique et décisionnelle | Approche de recherche reliant organisations, information, connaissances et décisions |
+| [JDGF — Judicial Data Governance Framework](https://github.com/lioneldyla/jdgf-framework) | Judicial data governance methodology covering data quality, accountability and institutional maturity |
+| MDA — Diligence–Action Method | Integrated approach to institutional action management, monitoring and evaluation, linking planned activities, completed actions, evidence and outstanding work |
+| MIISII — Integrated Method for Institutional Information Systems Engineering | Methodological framework covering organisational diagnosis, system design, evaluation and sustainable transformation |
+| Institutional, Systems and Decision Intelligence | Research approach connecting organisations, information, knowledge and decision-making |
 
-**Statut scientifique :** JDGF, MDA et MIISII sont des travaux de recherche et méthodes en cours d’élaboration ou d’expérimentation. MDA et MIISII font l’objet de documents de travail non publiés. Les manuscrits, prototypes et publications évaluées par les pairs sont distingués ; aucune validation académique non établie n’est revendiquée.
+**Research status:** JDGF, MDA and MIISII are proposed methodological frameworks under development or experimentation. MDA and MIISII are documented in unpublished working papers. Research manuscripts, engineering prototypes and peer-reviewed publications are distinguished; no academic validation is claimed without supporting evidence.
 
-Le [WP01](https://github.com/lioneldyla/judicial-data-ai-governance-portfolio/tree/main/working_papers/WP01), consacré à la gouvernance des données judiciaires et à l’IA responsable, est en préparation. Le manuscrit public reste un brouillon ; aucun DOI ni article évalué par les pairs n’est confirmé.
+[WP01](https://github.com/lioneldyla/judicial-data-ai-governance-portfolio/tree/main/working_papers/WP01), on judicial data governance and responsible AI, is in preparation. The publicly accessible manuscript remains a draft; no DOI or peer-reviewed publication has been confirmed.
 
-[Portefeuille de recherche et infrastructure documentaire](https://github.com/lioneldyla/judicial-data-ai-governance-portfolio) · [Working papers et états des manuscrits](https://github.com/lioneldyla/working-papers)
+[Research Portfolio and Digital Infrastructure](https://github.com/lioneldyla/judicial-data-ai-governance-portfolio) · [Working Papers and Manuscript Status](https://github.com/lioneldyla/working-papers)
 
-## 05 · Portefeuille public | Selected public projects
+## 05 · Selected Public Projects
 
-| Projet | Objet et statut |
+| Project | Scope and development status |
 | --- | --- |
-| [Judicial Data Governance Framework](https://github.com/lioneldyla/jdgf-framework) | Cadre méthodologique de recherche en développement pour les institutions judiciaires |
-| [JDGF Lab Framework](https://github.com/lioneldyla/JDGF-LAB-FRAMEWORK) | Socle modulaire open source de gouvernance, contrats, connaissances et workflows supervisés ; developer preview |
-| [SISAJ](https://github.com/lioneldyla/SISAJ) | Démonstrateur de registre, suivi procédural et reporting judiciaire, uniquement sur données synthétiques ; recette institutionnelle non établie |
-| [CS GREFFE OS V2](https://github.com/lioneldyla/cs-greffe-os-v2) | Prototype de formation numérique et de structuration des connaissances des greffes |
-| [Judicial Statistics](https://github.com/lioneldyla/judicial-statistics) | Documentation des méthodes de collecte, de traitement et d’analyse des statistiques judiciaires |
-| [Monitor the Reactor](https://github.com/lioneldyla/monitor-the-reactor) | Projet de formation Data Science & AI : détection d’anomalies, machine learning et API |
-| [Research Digital Infrastructure](https://github.com/lioneldyla/judicial-data-ai-governance-portfolio) | Programme scientifique, documentation méthodologique, suivi des manuscrits et science ouverte |
+| [Judicial Data Governance Framework](https://github.com/lioneldyla/jdgf-framework) | Research methodology under development for judicial institutions |
+| [JDGF Lab Framework](https://github.com/lioneldyla/JDGF-LAB-FRAMEWORK) | Modular open-source foundation for project governance, versioned contracts, knowledge systems and supervised workflows; developer preview |
+| [SISAJ](https://github.com/lioneldyla/SISAJ) | Demonstration system for judicial registries, procedural tracking and reporting, using synthetic data exclusively; institutional acceptance testing remains outstanding |
+| [CS GREFFE OS V2](https://github.com/lioneldyla/cs-greffe-os-v2) | Digital learning and knowledge management prototype for court registry services |
+| [Judicial Statistics](https://github.com/lioneldyla/judicial-statistics) | Documentation of judicial statistics collection, processing and analytical methodologies |
+| [Monitor the Reactor](https://github.com/lioneldyla/monitor-the-reactor) | Data Science & AI training project involving anomaly detection, machine learning and API development |
+| [Research Digital Infrastructure](https://github.com/lioneldyla/judicial-data-ai-governance-portfolio) | Research programme, methodological documentation, manuscript management and open science |
 
-### Autres travaux d’ingénierie | Additional engineering work
+### Additional Engineering Initiatives
 
-- **LIAOS** — plateforme d’intelligence documentaire locale : ingestion, provenance, recherche lexicale, citations, évaluation et intégration de modèles locaux.
-- **DIPS / AI PhD Agent** — recherche d’opportunités doctorales, qualification des critères et aide à la décision avec validation humaine.
-- **SPJEJ / PJEJ Data Pipeline** — extraction et normalisation de données hétérogènes, contrôles qualité, traçabilité et restitution analytique.
-- **LEKEN.CI** — expérimentation d'une plateforme économique locale et d’un moteur d’aide à la recherche de produits et services.
+- **LIAOS:** local-first document intelligence platform combining document ingestion, provenance, lexical retrieval, citations, evaluation and local language model integration.
+- **DIPS / AI PhD Agent:** doctoral opportunity intelligence, eligibility assessment and decision support with human validation.
+- **SPJEJ / PJEJ Data Pipeline:** extraction and standardisation of heterogeneous datasets, data quality controls, traceability and analytical reporting.
+- **LEKEN.CI:** experimental local economic platform supporting the discovery of products and services.
 
-Ces travaux ont des niveaux de maturité différents. Les dépôts, environnements et données non publics restent soumis à leurs propres règles d’accès.
+These initiatives are at different stages of development. Non-public repositories, environments and datasets remain subject to their respective access and governance requirements.
 
-## 06 · Vision DYLA 2030 | Engineering and knowledge ecosystem
+## 06 · DYLA 2030: An Integrated Engineering and Knowledge Ecosystem
 
-DYLA 2030 est une démarche de structuration progressive de mes activités professionnelles, scientifiques et technologiques.
+DYLA 2030 is a strategic initiative to progressively structure my professional, research and technological activities within a coherent ecosystem.
 
-- **Vaisseau Mère** — principe de continuité et de capitalisation entre projets autonomes : documentation, décisions, preuves et points de reprise.
-- **DYLA Cloud** — concept d’infrastructure hybride et local-first, en cours de conception, destiné à réunir l’accès aux connaissances, les outils de travail et les services numériques sans imposer la centralisation des données sensibles.
-- **DYLA AI** — orientation de recherche et d’expérimentation autour d’assistants spécialisés, de l’intelligence documentaire et de l’IA locale, avec des contrôles d’accès et une supervision humaine.
-- **MDA** — méthode transversale pour documenter l’exécution, les résultats vérifiables et les chantiers à poursuivre.
-
-Ce dispositif repose sur un principe : **travailler localement, coordonner globalement, synchroniser aux jalons et capitaliser les acquis**, sans compromettre l’autonomie des projets.
-
-*These initiatives are an evolving architecture and research direction, not a claim that every component is operational or institutionally deployed.*
-
-## 07 · Compétences techniques | Technical toolkit
-
-| Domaine | Technologies et pratiques |
+| Initiative | Strategic purpose |
 | --- | --- |
-| Données et BI | Python, SQL, pandas, PostgreSQL, SQLite, Excel, Power BI, ETL, data quality, metadata, provenance |
-| Développement | FastAPI, REST APIs, Streamlit, JavaScript/TypeScript, React, Node.js, interfaces métiers |
-| Recherche documentaire | FTS5, BM25, ingestion documentaire, retrieval, citations, Goldsets, Hit@k, Precision@k, Recall@k, MRR, nDCG |
-| IA et connaissance | Ollama, LM Studio, LLM locaux, RAG, évaluation, human-in-the-loop, gouvernance de l’IA |
-| Ingénierie et exploitation | Git, GitHub Actions, Docker, Linux, CI/CD, tests automatisés, journalisation, sauvegarde et reprise |
-| Gouvernance et méthodes | PMBOK, DAMA-DMBOK, COBIT, TOGAF, ISO 8000, ISO 27001, gestion des connaissances, conduite du changement |
+| **Vaisseau Mère (Mothership)** | Project continuity and knowledge retention across autonomous initiatives through documentation, decision records, evidence and handover points |
+| **DYLA Cloud** | Hybrid, local-first infrastructure concept under design, intended to connect knowledge access, work environments and digital services without requiring the centralisation of sensitive data |
+| **DYLA AI** | Research and experimentation in specialised AI assistants, document intelligence and local AI, with access controls and human oversight |
+| **MDA** | Cross-cutting methodology for documenting implementation, verifiable results and outstanding actions |
 
-## 08 · Statistiques et références | Official statistical references
+The ecosystem follows a guiding principle:
 
-Les annuaires ci-dessous sont des publications institutionnelles du ministère de la Justice de Côte d’Ivoire ; ils ne sont pas présentés comme des publications individuelles.
+**Work locally, coordinate globally, synchronise at key milestones and systematically retain lessons learned, while preserving project autonomy.**
 
-- [Statistiques judiciaires officielles](https://www.justice.ci/judiciaires/)
-- [Annuaire des statistiques judiciaires et pénitentiaires 2021–2022](https://www.justice.ci/wp-content/uploads/2023/01/Annuaire-2021-2022.pdf)
-- [Annuaire des statistiques judiciaires et pénitentiaires 2019–2020](https://www.justice.ci/wp-content/uploads/2021/12/ANNUAIRE_20_-juillet-2020.pdf)
-- [Annuaire des statistiques judiciaires et pénitentiaires 2017–2018](https://www.justice.ci/wp-content/uploads/2021/12/ANNUAIRE-STAT-JUDICIAIRES-ET-PENITENTIARES-2017-2018.pdf)
+These initiatives represent an evolving architecture and research direction. Not all components are operational or institutionally deployed.
 
-## 09 · Collaborations | Open to collaboration
+## 07 · Technical Capabilities
 
-Je suis ouvert à la consultance, à la formation, à l’assistance technique, à la recherche appliquée et aux collaborations interdisciplinaires, notamment sur :
+| Domain | Technologies and practices |
+| --- | --- |
+| Data Engineering and Business Intelligence | Python, SQL, pandas, PostgreSQL, SQLite, Excel, Power BI, ETL, data quality, metadata and data provenance |
+| Software Engineering | FastAPI, REST APIs, Streamlit, JavaScript/TypeScript, React, Node.js and business application interfaces |
+| Document Intelligence and Information Retrieval | FTS5, BM25, document ingestion, retrieval, citations, Goldsets, Hit@k, Precision@k, Recall@k, MRR and nDCG |
+| AI and Knowledge Engineering | Ollama, LM Studio, local LLMs, RAG, evaluation, human-in-the-loop workflows and AI governance |
+| DevOps and Systems Operations | Git, GitHub Actions, Docker, Linux, CI/CD, automated testing, logging, backup and recovery |
+| Governance and Management Frameworks | PMBOK, DAMA-DMBOK, COBIT, TOGAF, ISO 8000, ISO 27001, knowledge management and change management |
 
-- Modernisation et performance des organisations publiques.
-- Gouvernance institutionnelle, gestion de projets et programmes.
-- Transformation numérique, justice numérique, données et intelligence artificielle responsable.
-- Ingénierie des données, Business Intelligence, recherche documentaire et gestion des connaissances.
-- Recherche d’encadrement doctoral, partenariats de recherche et coopération institutionnelle.
+## 08 · Official Judicial Statistics and Institutional References
 
-*Open to consulting, capacity building, applied research, technical assistance and doctoral research collaborations in public governance, digital justice, data engineering and responsible AI.*
+The following yearbooks are official institutional publications of the Ministry of Justice of Côte d’Ivoire. They are presented as institutional references, not individual publications.
+
+- [Official Judicial Statistics Repository](https://www.justice.ci/judiciaires/)
+- [Judicial and Penitentiary Statistics Yearbook 2021–2022](https://www.justice.ci/wp-content/uploads/2023/01/Annuaire-2021-2022.pdf)
+- [Judicial and Penitentiary Statistics Yearbook 2019–2020](https://www.justice.ci/wp-content/uploads/2021/12/ANNUAIRE_20_-juillet-2020.pdf)
+- [Judicial and Penitentiary Statistics Yearbook 2017–2018](https://www.justice.ci/wp-content/uploads/2021/12/ANNUAIRE-STAT-JUDICIAIRES-ET-PENITENTIARES-2017-2018.pdf)
+
+## 09 · Professional and Research Collaboration
+
+I welcome opportunities for consultancy, capacity building, technical assistance, applied research and interdisciplinary collaboration in the following areas:
+
+- Public-sector modernisation and institutional performance.
+- Institutional governance, project and programme management.
+- Digital transformation, digital justice, data governance and responsible AI.
+- Data engineering, business intelligence, document intelligence and knowledge management.
+- Doctoral supervision and co-supervision opportunities, research partnerships and institutional cooperation.
+
+I am particularly interested in contributing to public institutions, international organisations, development partners and research institutions working on governance, institutional reform and responsible technological innovation.
 
 [LinkedIn](https://www.linkedin.com/in/dylaprod/) · [ORCID](https://orcid.org/0009-0007-3762-9792) · [Contact](mailto:dystonny@gmail.com)
 
 ---
 
-*Dernière actualisation / Last updated: December 2026.*
+*Last updated: December 2026.*
